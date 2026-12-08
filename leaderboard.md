@@ -5,7 +5,7 @@
 - [turning my house into a ramen shop | things to remember](https://youtu.be/RBDZBPQs_fI) - 507 views
 - [graduation | things to remember](https://youtu.be/l2r22Se8iw4) - 236 views
 - [state tournament | goober ball](https://youtu.be/Ci5MFGdfzOE) - 171 views
-- [florida, 2025 | things to remember](https://youtu.be/EGSwAs7yjAY) - 161 views
+- [florida, 2025 | things to remember](https://youtu.be/EGSwAs7yjAY) - 163 views
 
 ## Top 5 Most Liked Videos
 - [my top 100 favorite songs of all time](https://youtu.be/zYnjnriU374) - 50 likes
@@ -15,4 +15,4 @@
 - [florida, 2025 | things to remember](https://youtu.be/EGSwAs7yjAY) - 4 likes
 
 ## Fastest Growing Video
-🔹 [finals | goober ball](https://youtu.be/srDTP8KR9QE) - 63 views & 0 likes
+🔹 [finals | goober ball](https://youtu.be/srDTP8KR9QE) - 64 views & 0 likes
