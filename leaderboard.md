@@ -1,9 +1,9 @@
 # YouTube Video Leaderboard
 
 ## Top 5 Most Viewed Videos
-- [my top 100 favorite songs of all time](https://youtu.be/zYnjnriU374) - 1620 views
-- [turning my house into a ramen shop | things to remember](https://youtu.be/RBDZBPQs_fI) - 509 views
-- [graduation | things to remember](https://youtu.be/l2r22Se8iw4) - 238 views
+- [my top 100 favorite songs of all time](https://youtu.be/zYnjnriU374) - 1621 views
+- [turning my house into a ramen shop | things to remember](https://youtu.be/RBDZBPQs_fI) - 512 views
+- [graduation | things to remember](https://youtu.be/l2r22Se8iw4) - 239 views
 - [state tournament | goober ball](https://youtu.be/Ci5MFGdfzOE) - 171 views
 - [florida, 2025 | things to remember](https://youtu.be/EGSwAs7yjAY) - 166 views
 
